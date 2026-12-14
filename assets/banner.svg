@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Customer Portal Software Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#131c31" />
+      <stop offset="100%" stop-color="#1a103c" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#c4b5fd" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs (kept behind text) -->
+  <circle cx="220" cy="90" r="170" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;130;90" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="960" cy="220" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;900;960" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="220;180;220" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle Animated Flow Line -->
+  <path d="M 0 270 Q 300 230 600 265 T 1200 245" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" values="0;-36" dur="3s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Foreground Text (always on top) -->
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="118" font-size="42" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome Customer Portal Software
+    </text>
+    <text x="600" y="162" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of SaaS Platforms &amp; Open-Source Client Portals
+    </text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <g transform="translate(170, 215)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#0f172a" fill-opacity="0.75" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text y="5" fill="#e0f2fe">White-Label Portals</text>
+    </g>
+    <g transform="translate(380, 215)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#0f172a" fill-opacity="0.75" stroke="#8b5cf6" stroke-opacity="0.5" />
+      <text y="5" fill="#ede9fe">Self-Service Billing</text>
+    </g>
+    <g transform="translate(600, 215)">
+      <rect x="-95" y="-16" width="190" height="32" rx="16" fill="#0f172a" fill-opacity="0.75" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text y="5" fill="#e0f2fe">Support &amp; Helpdesk</text>
+    </g>
+    <g transform="translate(825, 215)">
+      <rect x="-90" y="-16" width="180" height="32" rx="16" fill="#0f172a" fill-opacity="0.75" stroke="#8b5cf6" stroke-opacity="0.5" />
+      <text y="5" fill="#ede9fe">Secure File Exchange</text>
+    </g>
+    <g transform="translate(1035, 215)">
+      <rect x="-80" y="-16" width="160" height="32" rx="16" fill="#0f172a" fill-opacity="0.75" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text y="5" fill="#e0f2fe">Open-Source Stacks</text>
+    </g>
+  </g>
+</svg>
