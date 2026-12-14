@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Copilot (Assembly)](https://copilot.com)**  
-
-  Modern white-label client portal platform for service businesses uniting messaging, file sharing, contracts, intake forms, subscriptions, and custom app embeds under a custom domain.
-
-
-
-- **[SuiteDash](https://suitedash.com)**  
-
-  All-in-one white-label business software combining client portals, CRM, project management, appointment scheduling, proposals, and automated client onboarding flows.
-
-
-
-- **[Softr](https://softr.io)**  
-
-  No-code client portal and web app builder turning Airtable, Google Sheets, HubSpot, and SQL databases into branded customer portals with granular role-based permissions.
-
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Customer service platform offering customizable branded Help Centers, customer ticket tracking portals, community forums, and AI self-service bots.
-
-
-
-- **[Freshdesk](https://freshworks.com)**  
-
-  Cloud customer support suite featuring customizable self-service portals, searchable knowledge bases, ticket status dashboards, and multi-product branding.
-
-
-
-- **[Intuit Customer Portal (QuickBooks & Practice Management)](https://intuit.com)**  
-
-  Client-facing billing and document portal enabling customers to view estimates, pay invoices online, download statements, and exchange tax/accounting files.
-
-
-
-- **[Moxo](https://moxo.com)**  
-
-  Client interaction workflow platform offering branded web and mobile portals with interactive action items, video/text messaging, document annotation, and e-signatures.
-
-
-
-- **[Clinked](https://clinked.com)**  
-
-  White-label cloud client portal and virtual data room built for accounting, legal, and advisory firms needing encrypted file sharing, audit trails, and group workspaces.
-
-
-
-- **[Zoho Creator](https://zoho.com)**  
-
-  Low-code application development platform enabling businesses to build custom, branded customer portals with granular user permissions, workflows, and mobile apps.
-
-
-
-- **[ClientPortal](https://client-portal.io)**  
-
-  Lightweight, project-focused client dashboard plugin for WordPress designed to organize deliverables, onboarding checklists, and client links in one clean interface.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit Customer Portal (QuickBooks & Practice Management)](https://intuit.com)** | Client-facing billing and document portal enabling customers to view estimates, pay invoices online, download statements, and exchange tax/accounting files. | $38/month (Simple Start, 1 user) | Free forever tier limited to 1 user & ~2 custom invoices/month; 30-day free trial on paid plans (credit card required, tied to selected tier limits) | ~$21.45B annual revenue (FY2026); ~$75B market cap |
+| **[Zendesk](https://zendesk.com)** | Customer service platform offering customizable branded Help Centers, customer ticket tracking portals, community forums, and AI self-service bots. | $19/agent/month billed annually (Support Team); $55/agent/month (Suite Team) | 14-day free trial (no credit card required) with Suite Professional features & sandboxed AI/resolution caps | ~$2.0B ARR; $10.2B buyout valuation |
+| **[Zoho Creator](https://zoho.com)** | Low-code application development platform enabling businesses to build custom, branded customer portals with granular user permissions, workflows, and mobile apps. | $8/user/month billed annually ($12/user/month monthly) for Standard | Free forever plan limited to 1 application, 5,000 records, and up to 3 users (no custom schedules or external embeds) | ~$1.5B+ annual revenue (Zoho Corp); ~$12B–$12.5B est. valuation |
+| **[Freshdesk](https://freshworks.com)** | Cloud customer support suite featuring customizable self-service portals, searchable knowledge bases, ticket status dashboards, and multi-product branding. | $19/agent/month billed annually (Growth, includes 500 Freddy AI sessions) | 14-day free trial (no credit card required) with Enterprise-tier ticketing & portal features | >$1.0B ARR (Freshworks, Nasdaq: FRSH) |
+| **[Moxo](https://moxo.com)** | Client interaction workflow platform offering branded web and mobile portals with interactive action items, video/text messaging, document annotation, and e-signatures. | $5,000/year (~$416/month) billed annually (Team Plan, unlimited seats) | No permanent free tier; guided free trial / proof-of-concept available upon request with demo | ~$26M est. annual revenue |
+| **[Softr](https://softr.io)** | No-code client portal and web app builder turning Airtable, Google Sheets, HubSpot, and SQL databases into branded customer portals with granular role-based permissions. | $19/month billed annually (Basic) | Free forever plan limited to 5 app users, 3 builders, 5,000 database records, 500 workflow actions/month, and `*.softr.app` subdomain | Venture-backed (Series A/B); private revenue undisclosed |
+| **[SuiteDash](https://suitedash.com)** | All-in-one white-label business software combining client portals, CRM, project management, appointment scheduling, proposals, and automated client onboarding flows. | $19/month or $180/year (Start Plan, 100 GB storage, unlimited users/clients) | 30-day free trial (no credit card required) with full Pinnacle Plan features | ~$5.6M est. ARR (bootstrapped) |
+| **[Copilot (Assembly)](https://copilot.com)** | Modern white-label client portal platform for service businesses uniting messaging, file sharing, contracts, intake forms, subscriptions, and custom app embeds under a custom domain. | $29/month billed annually | Free forever plan with core client experience & basic publishable apps (no custom domain or white-labeling) | ~$4M est. ARR (venture-backed) |
+| **[Clinked](https://clinked.com)** | White-label cloud client portal and virtual data room built for accounting, legal, and advisory firms needing encrypted file sharing, audit trails, and group workspaces. | $77–$119/month (Lite/Start Up); $239/month billed annually (Standard, 100 members, 1 TB) | 14-day free trial with Standard workspace features (no permanent free tier) | ~$2M ARR; $2.4M total funding |
+| **[ClientPortal](https://client-portal.io)** | Lightweight, project-focused client dashboard plugin for WordPress designed to organize deliverables, onboarding checklists, and client links in one clean interface. | $199/year (Single-Site License, unlimited portals & clients) | No free trial (self-hosted WordPress plugin); 14-day money-back guarantee on first-time purchases | Bootstrapped micro-SaaS; revenue undisclosed |
 
 
 
